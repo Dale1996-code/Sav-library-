@@ -927,7 +927,7 @@ export default function App() {
       <header className="sticky top-0 z-40 bg-zinc-50/80 backdrop-blur border-b border-zinc-100">
         <div className="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
           <div>
-            <div className="text-lg font-semibold leading-tight">Personal Book Library</div>
+            <div className="text-lg font-semibold leading-tight">Savanah's Book Library</div>
             <div className="text-xs text-zinc-600">Everything is saved on this device (localStorage).</div>
           </div>
 
